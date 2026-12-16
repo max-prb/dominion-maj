@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "notes": "Mises à jour automatiques, interface pour PC portable, jeu plus fluide.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.2.0.exe",
-  "sha256": "3ad6656cfec89df299cead86e35c0afb0314f5c350fa339dd460e2fcd10f9f0f",
-  "date": "2026-12-16T14:47:03.319Z"
+  "version": "0.2.1",
+  "notes": "Zoom au pavé tactile (pincer) corrigé dans l'application.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.2.1.exe",
+  "sha256": "16034be880cac4326cda98b55cda8b96fc6572ee618ce3dc5a8b5889cb6f0163",
+  "date": "2026-12-16T14:54:53.064Z"
 }
