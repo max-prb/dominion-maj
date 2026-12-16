@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "notes": "Intrigues : espionnage (sabotage, révolte, vol de technologie, alliances secrètes), mariages royaux, soumission sans combat, religions et cultures.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.5.0.exe",
-  "sha256": "a85e28e25ee0ac27f354088870b3d20c46b4b930d4e088897ba56091ebc0a65a",
-  "date": "2026-12-16T15:50:44.025Z"
+  "version": "0.6.0",
+  "notes": "Grandes campagnes : Unifier l'Italie, la Reconquista, l'Empire de Charlemagne ; bilan de fin de partie avec courbes ; épées et cloches.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.6.0.exe",
+  "sha256": "f75e87e9e93d285a76a1c5fe9f68c7d32988de006ea3ac1b7d0d6084c97de2d3",
+  "date": "2026-12-16T16:21:09.518Z"
 }
