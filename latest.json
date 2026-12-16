@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "notes": "Une Europe vivante : événements à choix (épidémie, famine, mort du souverain…) et caractères des souverains (le Marchand, le Traître…).",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.3.0.exe",
-  "sha256": "f8950eb1dbab1a3d26ad41df8ba376d79cd5b7de7922e9c3f2c688226dc19b10",
-  "date": "2026-12-16T15:05:57.274Z"
+  "version": "0.4.0",
+  "notes": "L'art de la guerre : montagnes et fleuves, ravitaillement, généraux à placer sur les fronts, paix négociée (régions, tribut, vassalité).",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.4.0.exe",
+  "sha256": "39dd9399d86282c26d85d42a9ff0d9466f22dfecfd72b39030aab3cdb594f29a",
+  "date": "2026-12-16T15:26:01.004Z"
 }
