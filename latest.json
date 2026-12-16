@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "notes": "Zoom au pavé tactile (pincer) corrigé dans l'application.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.2.1.exe",
-  "sha256": "16034be880cac4326cda98b55cda8b96fc6572ee618ce3dc5a8b5889cb6f0163",
-  "date": "2026-12-16T14:54:53.064Z"
+  "version": "0.3.0",
+  "notes": "Une Europe vivante : événements à choix (épidémie, famine, mort du souverain…) et caractères des souverains (le Marchand, le Traître…).",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.3.0.exe",
+  "sha256": "f8950eb1dbab1a3d26ad41df8ba376d79cd5b7de7922e9c3f2c688226dc19b10",
+  "date": "2026-12-16T15:05:57.274Z"
 }
