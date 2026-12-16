@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "notes": "L'art de la guerre : montagnes et fleuves, ravitaillement, généraux à placer sur les fronts, paix négociée (régions, tribut, vassalité).",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.4.0.exe",
-  "sha256": "39dd9399d86282c26d85d42a9ff0d9466f22dfecfd72b39030aab3cdb594f29a",
-  "date": "2026-12-16T15:26:01.004Z"
+  "version": "0.5.0",
+  "notes": "Intrigues : espionnage (sabotage, révolte, vol de technologie, alliances secrètes), mariages royaux, soumission sans combat, religions et cultures.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.5.0.exe",
+  "sha256": "a85e28e25ee0ac27f354088870b3d20c46b4b930d4e088897ba56091ebc0a65a",
+  "date": "2026-12-16T15:50:44.025Z"
 }
