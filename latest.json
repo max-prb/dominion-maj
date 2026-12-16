@@ -1,7 +1,7 @@
 {
-  "version": "0.6.1",
-  "notes": "Agir vite en guerre : lever le maximum en un clic (touche L), barre de guerre avec « Tout ici » et « Paix », touches 1 à 4 pour les onglets.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.6.1.exe",
-  "sha256": "d31724946ae0f933e57e87655bdaf2475c97db20b8e20d66c3eac22418ae5675",
-  "date": "2026-12-16T17:23:24.220Z"
+  "version": "0.7.0",
+  "notes": "Sauvegardes et coups d'éclat : plusieurs sauvegardes nommées (charger, supprimer, nouvelle partie, bouton 💾), assaut (touche A) et défense héroïque (touche D) avec flèches et boucliers animés sur la carte.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.0.exe",
+  "sha256": "09d6afe6b3c8e90e60b3f56a3577b0225f42170af6fafd2c608f14e3faf234cd",
+  "date": "2026-12-16T20:19:01.155Z"
 }
