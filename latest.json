@@ -1,7 +1,7 @@
 {
-  "version": "0.7.1",
-  "notes": "Technologies à prix fixe, avec l'or qui manque et le temps d'épargne affichés dans l'onglet Savoir. Correction : une partie reprise continue exactement comme l'originale.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.1.exe",
-  "sha256": "f389dd21b3eb95d0d175d13cbd1fb56f66ca62f5de3c87e5732ca9224f84b6f1",
-  "date": "2026-12-23T08:10:54.517Z"
+  "version": "0.7.2",
+  "notes": "Alliances limitées : au plus 3 alliés par pays, et les coalitions ne s'allient plus en chaîne. Paix : tu peux céder des régions pour l'obtenir d'un ennemi plus fort.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.2.exe",
+  "sha256": "ae22a51c253295e0174ae6bc8694ded3a4c0fc79a9edb96f70a63dd21a40e905",
+  "date": "2026-12-23T08:35:21.206Z"
 }
