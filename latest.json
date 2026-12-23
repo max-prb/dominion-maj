@@ -1,7 +1,7 @@
 {
-  "version": "0.7.0",
-  "notes": "Sauvegardes et coups d'éclat : plusieurs sauvegardes nommées (charger, supprimer, nouvelle partie, bouton 💾), assaut (touche A) et défense héroïque (touche D) avec flèches et boucliers animés sur la carte.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.0.exe",
-  "sha256": "09d6afe6b3c8e90e60b3f56a3577b0225f42170af6fafd2c608f14e3faf234cd",
-  "date": "2026-12-16T20:19:01.155Z"
+  "version": "0.7.1",
+  "notes": "Technologies à prix fixe, avec l'or qui manque et le temps d'épargne affichés dans l'onglet Savoir. Correction : une partie reprise continue exactement comme l'originale.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.1.exe",
+  "sha256": "f389dd21b3eb95d0d175d13cbd1fb56f66ca62f5de3c87e5732ca9224f84b6f1",
+  "date": "2026-12-23T08:10:54.517Z"
 }
