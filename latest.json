@@ -1,7 +1,7 @@
 {
-  "version": "0.7.2",
-  "notes": "Alliances limitées : au plus 3 alliés par pays, et les coalitions ne s'allient plus en chaîne. Paix : tu peux céder des régions pour l'obtenir d'un ennemi plus fort.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.2.exe",
-  "sha256": "ae22a51c253295e0174ae6bc8694ded3a4c0fc79a9edb96f70a63dd21a40e905",
-  "date": "2026-12-23T08:35:21.206Z"
+  "version": "0.7.3",
+  "notes": "Placement automatique : le bouton « ⚡ Auto » sous chaque construction place d'un coup le plus possible de villes, forts, bases ou ateliers, aux meilleurs endroits.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.3.exe",
+  "sha256": "c194b5161eda257ee5fe458934346c70b70ee53b6db05334c8dd8dcc4ae77c6e",
+  "date": "2026-12-23T09:53:22.507Z"
 }
