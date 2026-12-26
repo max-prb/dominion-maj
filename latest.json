@@ -1,7 +1,7 @@
 {
-  "version": "0.7.3",
-  "notes": "Placement automatique : le bouton « ⚡ Auto » sous chaque construction place d'un coup le plus possible de villes, forts, bases ou ateliers, aux meilleurs endroits.",
-  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.7.3.exe",
-  "sha256": "c194b5161eda257ee5fe458934346c70b70ee53b6db05334c8dd8dcc4ae77c6e",
-  "date": "2026-12-23T09:53:22.507Z"
+  "version": "0.8.0",
+  "notes": "Multijoueur : joue avec tes amis, chacun chez soi. Crée une partie, donne le code, chacun choisit sa région ; discussion et diplomatie entre joueurs, l'IA remplace un joueur déconnecté.",
+  "url": "https://raw.githubusercontent.com/max-prb/dominion-maj/main/Dominion-0.8.0.exe",
+  "sha256": "d8e53427623ec118654662a8ab54592fc8969242e763bc8ddd12844ea6b76ef9",
+  "date": "2026-12-26T00:45:15.231Z"
 }
